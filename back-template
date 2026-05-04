@@ -1,0 +1,20 @@
+<div id="kard">
+    <div class="tags" id='tags'>{{Tags}}</div>
+    {{FrontSide}}
+
+    <hr id=answer>
+
+    {{Back}}
+
+    {{#BackAudio}}
+        {{BackAudio}}
+    {{/BackAudio}}
+
+    {{^BackAudio}}
+        {{tts en_GB:Back}}
+    {{/BackAudio}}
+
+    <div>&nbsp;</div>
+    <div id='extra'>{{Extra}}</div>
+</div>
+

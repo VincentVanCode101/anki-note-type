@@ -1,0 +1,12 @@
+<div id="kard">
+    <div class="tags">{{Tags}}</div>
+    {{Front}}
+
+    {{#FrontAudio}}
+        {{FrontAudio}}
+    {{/FrontAudio}}
+
+    {{^FrontAudio}}
+        {{tts en_GB:Front}}
+    {{/FrontAudio}}
+</div>
